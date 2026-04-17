@@ -1,162 +1,129 @@
-# Weather App
+# 🌤 Weather App (Full Stack)
 
-A modern, responsive full-stack weather application built with HTML, CSS, JavaScript (frontend) and Node.js with Express (backend).
+A modern full-stack weather application that allows users to check real-time weather information of any city.
 
-## Features
+Built using **HTML, CSS, JavaScript (Frontend)** and **Node.js with Express (Backend)**.
 
-- 🌤️ Modern UI with gradient background and glassmorphism design
-- 📱 Responsive design (mobile-friendly)
-- 🌡️ Real-time weather data (temperature, condition, feels like, humidity)
-- 🔍 City search functionality
-- ⚠️ Error handling for invalid cities
-- ⏳ Loading states
-- 🎨 Smooth animations and hover effects
+---
 
-## Tech Stack
+## 🚀 Features
 
-### Frontend
-- HTML5
-- CSS3 (no frameworks)
-- Vanilla JavaScript
+* 🌍 Search weather by city name
+* 🌡️ Real-time temperature display
+* ☁️ Weather condition (Sunny, Cloudy, Rainy, etc.)
+* 🤒 Feels-like temperature
+* 💧 Humidity information
+* ❌ Error handling for invalid cities
+* 📱 Responsive and clean UI
 
-### Backend
-- Node.js
-- Express.js
-- Axios for API calls
-- CORS enabled
+---
 
-### API
-- WeatherAPI (https://www.weatherapi.com/)
+## 🛠️ Tech Stack
 
-## Project Structure
+* Frontend: HTML, CSS, JavaScript
+* Backend: Node.js, Express.js
+* API: WeatherAPI
+* Tools: Axios, dotenv, CORS
+
+---
+
+## 📁 Project Structure
 
 ```
 weather-app/
-├── index.html          # Main HTML file
-├── style.css           # CSS styles
-├── script.js           # Frontend JavaScript
-├── server.js           # Backend server
-├── package.json        # Node.js dependencies
-├── .env               # Environment variables (API key)
-├── .gitignore         # Git ignore file
-└── README.md          # This file
+│── index.html
+│── style.css
+│── script.js
+│── server.js
+│── package.json
+│── .env
+│── .gitignore
+│── README.md
 ```
 
-## Installation
+---
 
-1. **Clone the repository:**
-   ```bash
-   git clone <repository-url>
-   cd weather-app
-   ```
+## ⚙️ Setup Instructions
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+### 1️⃣ Clone the repository
 
-3. **Set up environment variables:**
-   - Get a free API key from [WeatherAPI](https://www.weatherapi.com/)
-   - Create a `.env` file in the root directory
-   - Add your API key:
-     ```
-     WEATHER_API_KEY=your_actual_api_key_here
-     ```
-
-## Usage
-
-### Running the Backend
-
-1. **Start the server:**
-   ```bash
-   npm start
-   ```
-   Or for development with auto-restart:
-   ```bash
-   npm run dev
-   ```
-
-2. The server will run on `http://localhost:3000`
-
-### Running the Frontend
-
-1. Open `index.html` in your browser
-   - You can open it directly in the browser or use a local server
-
-2. Enter a city name in the input field
-
-3. Click "Get Weather" or press Enter
-
-4. View the weather information
-
-## API Endpoints
-
-### GET /weather
-Fetches weather data for a specified city.
-
-**Query Parameters:**
-- `city` (required): Name of the city
-
-**Example:**
 ```
-GET http://localhost:3000/weather?city=London
+git clone https://github.com/your-username/weather-app.git
+cd weather-app
 ```
 
-**Response:**
-```json
-{
-  "city": "London",
-  "country": "United Kingdom",
-  "temperature": 15.0,
-  "condition": "Partly cloudy",
-  "feelsLike": 14.0,
-  "humidity": 72,
-  "icon": "//cdn.weatherapi.com/weather/64x64/day/116.png"
-}
+---
+
+### 2️⃣ Install dependencies
+
+```
+npm install
 ```
 
-## Deployment
+---
 
-### Backend Deployment
-1. Choose a hosting service (Heroku, Railway, Render, etc.)
-2. Set environment variables in your hosting platform
-3. Deploy the Node.js application
+### 3️⃣ Add your API key
 
-### Frontend Deployment
-1. The frontend is a static HTML file, so you can host it on any static hosting service (GitHub Pages, Netlify, Vercel, etc.)
-2. Update the API endpoint in `script.js` to point to your deployed backend URL
+Create a `.env` file in the root folder and add:
 
-### Example Deployment Steps
+```
+API_KEY=your_api_key_here
+```
 
-**For Backend (using Railway):**
-1. Connect your GitHub repository to Railway
-2. Add environment variable: `WEATHER_API_KEY=your_key`
-3. Deploy
+---
 
-**For Frontend (using Netlify):**
-1. Upload `index.html`, `style.css`, and `script.js` to Netlify
-2. Update the fetch URL in `script.js` to your backend URL
-3. Deploy
+### 4️⃣ Run the backend server
 
-## Security Notes
+```
+node server.js
+```
 
-- The API key is stored securely in the backend `.env` file
-- Never expose API keys in frontend code
-- The `.env` file is included in `.gitignore` to prevent accidental commits
+Server will run on:
 
-## Contributing
+```
+http://localhost:3000
+```
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
+---
 
-## License
+### 5️⃣ Run the frontend
 
-This project is licensed under the ISC License.
+Open `index.html` in browser or use Live Server.
 
-## Acknowledgments
+---
 
-- Weather data provided by [WeatherAPI](https://www.weatherapi.com/)
-- Icons from WeatherAPI
+## 🌐 How it Works
+
+1. User enters a city name
+2. Frontend sends request to backend
+3. Backend fetches data from WeatherAPI
+4. Weather data is returned and displayed on UI
+
+---
+
+## 🔐 Security Note
+
+* API key is stored securely using `.env`
+* `.env` file is excluded using `.gitignore`
+* API key is NOT exposed in frontend
+
+---
+
+## 🚀 Future Improvements
+
+* 📍 Auto-detect user location
+* 🌦️ Weather icons and animations
+* 📊 More weather details (wind speed, pressure)
+* 🌐 Deploy full app online
+
+---
+
+## 🙌 Acknowledgement
+
+* Weather data provided by WeatherAPI
+
+---
+
+## 📌 Author
+
+Made with 💻 by [Your Name]
